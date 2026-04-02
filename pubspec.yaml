@@ -1,0 +1,49 @@
+name: biosync
+description: Bio-Sync Environmental Health Utility.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.7.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  flutter_riverpod: ^3.0.3
+  riverpod_annotation: ^3.0.3
+
+  health: ^13.3.1
+  drift: ^2.23.0
+  sqlite3_flutter_libs: ^0.5.31
+
+  workmanager: ^0.9.0+3
+
+  dio: ^5.9.0
+  geolocator: ^13.0.4
+  google_maps_flutter: ^2.12.0
+
+  fl_chart: ^1.1.1
+  permission_handler: ^12.0.1
+
+  freezed_annotation: ^3.1.0
+  json_annotation: ^4.9.0
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  intl: ^0.20.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+  build_runner: ^2.6.0
+  riverpod_generator: ^3.0.3
+  drift_dev: ^2.23.1
+  freezed: ^3.2.3
+  json_serializable: ^6.11.0
+
+flutter:
+  uses-material-design: true
